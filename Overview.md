@@ -16,7 +16,7 @@ Each event can represent, for example:
 - The completion of a quest
 - The appearance of a special event on the map
 
-The Chronicle package is designed to be **network-agnostic**: entries are generated and validated by a central manager, then broadcast to clients via a **broadcaster implementing `IChronicleBroadcaster`**. This allow Chronicle to be used for both local and multiplayer games using Unity Fusion or any other network solution.
+The Chronicle package is designed to be **network-agnostic**: entries are generated and validated by a central manager, then broadcast to clients via a **broadcaster implementing `IChronicleBroadcaster`**. This allows Chronicle to be used for both local and multiplayer games using Unity Fusion or any other network solution.
 
 ---
 
@@ -27,7 +27,7 @@ Here is a summary of Chronicle's main features:
 - A unique identifier and timestamp can be used to check for event duplication.
 - Events can be filtered by priority.
 - A manager manages the history and sends data.
-- Customers can be allowed to define how they respond to events.
+- Developers can be allowed to define how they respond to events.
 
 ---
 
