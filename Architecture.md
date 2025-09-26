@@ -80,9 +80,11 @@ Interface to **resolve actions** when a player interacts with an event.
 - Execute specific logic (e.g., focus a map, open a popup, play a sound).
 - Decouples **event data** from **event handling**.
 
+```csharp
 public interface IChronicleActionResolver {
     void ExecuteAction(ChronicleEntry entry);
 }
+```
 
 ---
 
@@ -103,7 +105,7 @@ public interface IEventType {}
 
 Enum for event priority:
 
-```
+```csharp
 [Serializable]
 public enum ChroniclePriority {
     Low,
