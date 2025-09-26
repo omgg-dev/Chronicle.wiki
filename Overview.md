@@ -1,7 +1,7 @@
 # OMGG Chronicle - Overview
 
 <p align="center">
-    ![OMGG's Logo](https://github.com/omgg-dev/OMGG/blob/main/Assets/Logo_SideFullText_Big.svg)
+    <img alt="OMGG's Logo" src="https://github.com/omgg-dev/OMGG/blob/main/Assets/Logo_SideFullText_Big.svg" />
 </p>
 
 ---
